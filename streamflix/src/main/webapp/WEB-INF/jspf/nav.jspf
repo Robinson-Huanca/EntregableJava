@@ -1,0 +1,8 @@
+<nav class="nav">
+	<a class="logo" href="inicio.jsp">STREAMFLIX</a>
+	<a class="l" href="inicio.jsp">Inicio</a>
+	<a class="l" href="encuesta.jsp">Encuesta</a>
+	<span class="sp"></span>
+	<span class="l"><%=LOGICA.Util.esc((String) session.getAttribute("nombre"))%></span>
+	<a class="l" href="logout.jsp">Salir</a>
+</nav>

@@ -1,0 +1,74 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #141414; color: #fff; font-family: Arial, Helvetica, sans-serif; }
+a { color: inherit; text-decoration: none; }
+
+/* ---------- barra superior ---------- */
+.nav { position: fixed; top: 0; left: 0; right: 0; height: 64px; display: flex; align-items: center;
+	gap: 22px; padding: 0 4%; background: linear-gradient(rgba(0,0,0,.85), rgba(0,0,0,0)); z-index: 10; }
+.logo { color: #e50914; font-size: 28px; font-weight: bold; letter-spacing: 2px; }
+.nav .l { font-size: 14px; color: #e5e5e5; }
+.nav a.l:hover { color: #b3b3b3; }
+.nav .sp { flex: 1; }
+
+/* ---------- portada ---------- */
+.hero { min-height: 72vh; display: flex; align-items: flex-end; padding: 0 4% 7%;
+	background: linear-gradient(160deg, #3a3a3a, #141414); }
+.hero-in { max-width: 640px; }
+.hero h1 { font-size: 48px; margin: 8px 0; }
+.hero p { color: #ddd; }
+.match { color: #46d369; font-weight: bold; }
+.btn { display: inline-block; background: #e50914; color: #fff; border: 0; border-radius: 4px;
+	padding: 11px 26px; font-size: 16px; font-weight: bold; cursor: pointer; }
+.btn:hover { background: #f6121d; }
+
+/* ---------- filas de tarjetas ---------- */
+.fila { padding: 0 4%; margin: 26px 0; }
+.fila h2 { font-size: 20px; margin: 0 0 8px; }
+.scroll { display: flex; gap: 10px; overflow-x: auto; padding: 8px 0 18px; }
+.card { flex: 0 0 190px; height: 270px; border-radius: 6px; padding: 14px; display: flex;
+	flex-direction: column; justify-content: flex-end; gap: 4px; background: #333; transition: transform .2s; }
+.card:hover { transform: scale(1.07); }
+.card .t { font-weight: bold; font-size: 16px; }
+.card .m { font-size: 12px; color: #ddd; }
+.card .b { font-size: 12px; color: #46d369; font-weight: bold; }
+
+/* colores por genero raiz (1 Accion, 2 Drama, 3 Comedia, 4 Ciencia Ficcion, 5 Terror, 6 Animacion, 7 Fantasia) */
+.g1 { background: linear-gradient(160deg, #b8501e, #1a0d08); }
+.g2 { background: linear-gradient(160deg, #3b4fb8, #0b0e1d); }
+.g3 { background: linear-gradient(160deg, #c99a1a, #1d1706); }
+.g4 { background: linear-gradient(160deg, #148a96, #061a1c); }
+.g5 { background: linear-gradient(160deg, #6b1020, #0a0204); }
+.g6 { background: linear-gradient(160deg, #c2468f, #1d0a15); }
+.g7 { background: linear-gradient(160deg, #6a3fb5, #100a1d); }
+
+/* ---------- detalle de pelicula ---------- */
+.detalle { min-height: 55vh; display: flex; align-items: flex-end; padding: 90px 4% 30px; }
+.det-in { max-width: 680px; }
+.det-in h1 { font-size: 40px; margin: 0 0 8px; }
+.ok { color: #46d369; }
+.rate { background: rgba(0,0,0,.45); padding: 14px 18px; border-radius: 8px; margin-top: 14px; }
+.stars { display: flex; gap: 8px; }
+.stars label { cursor: pointer; position: relative; }
+.stars input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.stars span { display: inline-block; width: 40px; height: 40px; line-height: 40px; text-align: center;
+	border: 2px solid #777; border-radius: 50%; font-weight: bold; }
+.stars input:checked + span { background: #e50914; border-color: #e50914; }
+select, input[type=text], input[type=email], input[type=password], input[type=number] {
+	background: #333; color: #fff; border: 1px solid #555; border-radius: 4px; padding: 10px; font-size: 15px; }
+
+/* ---------- paginas simples ---------- */
+.pagina { padding: 90px 4% 40px; max-width: 800px; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #444; padding: 8px 16px; text-align: left; }
+
+/* ---------- login y registro ---------- */
+body.auth { display: flex; flex-direction: column; align-items: center; padding: 30px 12px;
+	background: linear-gradient(#000, #141414); min-height: 100vh; }
+.logo.big { font-size: 40px; margin-bottom: 20px; }
+.box { background: rgba(0,0,0,.75); width: 100%; max-width: 400px; padding: 32px; border-radius: 6px;
+	display: flex; flex-direction: column; gap: 14px; }
+.box h1 { margin: 0 0 6px; font-size: 28px; }
+.box input, .box select { width: 100%; }
+.error { background: #e87c03; color: #000; padding: 10px; border-radius: 4px; margin: 0; }
+.peq { color: #999; font-size: 13px; margin: 0; }
+.peq a { color: #fff; text-decoration: underline; }
