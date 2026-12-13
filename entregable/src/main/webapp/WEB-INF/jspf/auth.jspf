@@ -1,0 +1,9 @@
+<%
+	// Si no hay sesion iniciada, se manda al login
+	Integer idUsuarioObj = (Integer) session.getAttribute("idUsuario");
+	if (idUsuarioObj == null) {
+		response.sendRedirect("login.jsp");
+		return;
+	}
+	int idUsuario = idUsuarioObj.intValue();
+%>
